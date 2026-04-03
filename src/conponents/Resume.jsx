@@ -35,46 +35,6 @@ const Resume = () => {
                         </div>
                     </div>
                 </div>
-                <div className="resume_item">
-                    <h4 className="resume_title">Education</h4>
-                    <div className="resume_item_wrapper">
-                        <div className="resume_card">
-                            <h3>BSc in Computer Science</h3>
-                            <span>University of ULAV (2018 - 2022)</span>
-                            <p>Hen our power of choice is untrammelled and when nothing prevents our being able</p>
-                        </div>
-                        <div className="resume_card">
-                            <h3>BSc in Computer Science</h3>
-                            <span>University of ULAV (2018 - 2022)</span>
-                            <p>Hen our power of choice is untrammelled and when nothing prevents our being able</p>
-                        </div>
-                        <div className="resume_card">
-                            <h3>BSc in Computer Science</h3>
-                            <span>University of ULAV (2018 - 2022)</span>
-                            <p>Hen our power of choice is untrammelled and when nothing prevents our being able</p>
-                        </div>
-                    </div>
-                </div>
-                <div className="resume_item">
-                    <h4 className="resume_title">Education</h4>
-                    <div className="resume_item_wrapper">
-                        <div className="resume_card">
-                            <h3>BSc in Computer Science</h3>
-                            <span>University of ULAV (2018 - 2022)</span>
-                            <p>Hen our power of choice is untrammelled and when nothing prevents our being able</p>
-                        </div>
-                        <div className="resume_card">
-                            <h3>BSc in Computer Science</h3>
-                            <span>University of ULAV (2018 - 2022)</span>
-                            <p>Hen our power of choice is untrammelled and when nothing prevents our being able</p>
-                        </div>
-                        <div className="resume_card">
-                            <h3>BSc in Computer Science</h3>
-                            <span>University of ULAV (2018 - 2022)</span>
-                            <p>Hen our power of choice is untrammelled and when nothing prevents our being able</p>
-                        </div>
-                    </div>
-                </div>
             </div>
         </div>
      </section>

@@ -6,8 +6,8 @@ const About = () => {
       <section id="about">
         <div className="container">
             <div className="about_wrapper">
-                <div className="about_img">
-                    <img src="./images/about.jpg" alt="about"/>
+                <div className="">
+                    <img className='about_pic' src="./images/about.jpg" alt="about"/>
                 </div>
                 <div className="about_content">
                     <div className="subheading">

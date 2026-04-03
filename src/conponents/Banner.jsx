@@ -17,8 +17,8 @@ const Banner = () => {
                     <p>Nam libero tempore, cum soluta nobis est eligendi optio cumque nihil impedit quo minus id quod maxime placeat facere possimus, omnis voluptas assumenda est, omnis dolor repellendus. Temporibus autem quibusdam et.</p>
                     <button className="common_btn">Download My CV</button>
                 </div>
-                <div className="banner_img">
-                    <img src="./images/banner.jpg" alt="banner"/>
+                <div className="ba nner_img">
+                    <img className='banner_img_pic' src="./images/banner.jpg" alt="banner"/>
                 </div>
             </div>
         </div>

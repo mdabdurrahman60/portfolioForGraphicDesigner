@@ -110,15 +110,16 @@ ul,ol{
   
 }
 .banner_img{
-  width: 606px;
-  height: 850px;
+  width: 400px;
+  height: 650px;
   overflow: hidden;
 }
-.banner_img img{
-  height: 100%;
-  width: 100%;
-  object-fit: cover;
+.banner_img_pic{
+    height: 500px;
+    width: 400px;
+   border-radius: 100px;
 }
+
 .banner_content h1{
   font-size: 70px;
   font-weight: 700;
@@ -147,21 +148,22 @@ ul,ol{
   align-items: center;
 }
 .about_img{
-  width: 560px;
-  height: 768px;
-  background-color: red;
-  border-radius: 6px;
+  background-color: transparent;
+  border-radius: 100px;
   overflow: hidden;
-  -webkit-border-radius: 6px;
-  -moz-border-radius: 6px;
-  -ms-border-radius: 6px;
-  -o-border-radius: 6px;
+  -webkit-border-radius: 100px;
+  -moz-border-radius: 100px;
+  -ms-border-radius: 100px;
+  -o-border-radius: 100px;
 }
-.about_img img{
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
+.about_pic{
+width: 450px;
+  height: 600px;
+  border-radius: 100px;
+  border-color: orange;
 }
+
+
 .about_content{
   width: 645px;
 }
@@ -220,6 +222,7 @@ ul,ol{
 
 /* ============ Service Start Here =========== */
 #service{
+     background: var(--Gradint-Color, linear-gradient(256deg, rgba(255, 195, 152, 0.20) 26.56%, rgba(255, 234, 190, 0.30) 100%));
   margin-top: 137px;
   margin-bottom: 130px;
 }
@@ -335,6 +338,7 @@ ul,ol{
 
 /* ============ Portfolio Start Here =========== */
 #portfolio{
+     background: var(--Gradint-Color, linear-gradient(256deg, rgba(255, 195, 152, 0.20) 26.56%, rgba(255, 234, 190, 0.30) 100%));
   margin: 130px 0;
 }
 .port_wrapper{
@@ -434,6 +438,7 @@ ul,ol{
 
 /* ============ Partner Start Here =========== */
 .partner_wrapper{
+     background: var(--Gradint-Color, linear-gradient(256deg, rgba(255, 195, 152, 0.20) 26.56%, rgba(255, 234, 190, 0.30) 100%));
   display: flex;
   justify-content: space-between;
   margin-top: 50px;
@@ -522,6 +527,7 @@ ul,ol{
 
 /* ============ Contact Start Here =========== */
 #contact{
+     background: var(--Gradint-Color, linear-gradient(256deg, rgba(255, 195, 152, 0.20) 26.56%, rgba(255, 234, 190, 0.30) 100%));
   margin-bottom: 130px;
 }
 .contact_wrapper{
